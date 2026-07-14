@@ -1,0 +1,11 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local-only evidence containing sensitive data
+evidence/private/
+evidence/raw/
+
